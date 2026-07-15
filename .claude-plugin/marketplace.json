@@ -1,0 +1,13 @@
+{
+  "name": "shawn-verify",
+  "owner": {
+    "name": "Shawn Yang"
+  },
+  "plugins": [
+    {
+      "name": "verify",
+      "source": "./plugins/verify",
+      "description": "多模型交叉驗證：3 個獨立批判 agent 平行審查 + 有限辯論 + 仲裁，輸出修正建議與未解分歧。適用對外規格、法遵結論、正式 PRD 定稿等高錯誤成本內容。"
+    }
+  ]
+}

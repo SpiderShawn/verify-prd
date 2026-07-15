@@ -1,0 +1,9 @@
+{
+  "name": "verify",
+  "version": "1.0.0",
+  "description": "多模型交叉驗證流程：fact-checker / logic-reviewer / red-team 三個獨立批判 agent 平行審查，有限辯論後由 judge 仲裁，輸出逐處修正建議與未解分歧清單。",
+  "author": {
+    "name": "Shawn Yang"
+  },
+  "keywords": ["verify", "review", "multi-model", "prd", "confluence", "fact-check", "red-team"]
+}
